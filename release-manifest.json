@@ -1,0 +1,67 @@
+{
+  "manifest_version": 1,
+  "product": "Project INE",
+  "edition": "Standard",
+  "current_release": {
+    "name": "Project INE Standard v2.0 — Public Test 1",
+    "tag": "v2.0-public-test.1",
+    "channel": "public-test",
+    "prerelease": true,
+    "published_at": "2026-12-18T01:52:08Z",
+    "release_url": "https://github.com/Project-INE/Standard/releases/tag/v2.0-public-test.1",
+    "distribution_commit": "1dc0e934f2b8a653a398a40bc63e8b23aeff867c",
+    "engine": {
+      "version": "2.0",
+      "runtime_component_sha256": {
+        "Continuity-and-Persistence-Guide.txt": "22c068c69035dc5c23bf8de168b3da4440ec036840ed1f55df0362ce2ed19493",
+        "Narrative-Craft-Guide.txt": "198a1e596014dfaa21b87b4709df13c49e075ed5911d62e6e65a9a5091e4ee36",
+        "Project-Instructions-2.0.txt": "12946c7edfe9bf7efbea19cbc45e0a5a8aac936f2c15bd7be50c04a90de65964",
+        "Story-Creation-Guide.txt": "a28aa89e643443ceccdc874fbb6cb6f701b2fc6425012efa6e85d6d18cdb768c",
+        "World-Simulation-Guide.txt": "bb1727698e916e5abb78a1b6e625394d595b9092cea3aa492fe0af8f1bbbd005"
+      }
+    },
+    "receipt": {
+      "schema_version_for_new_draws": "2.0",
+      "engine_version_for_new_draws": "2.0",
+      "historical_receipts": "preserve_original_bytes_and_provenance",
+      "cross_version_redraw_supported": false
+    },
+    "download": {
+      "filename": "Project-INE-Standard-v2.0-Public-Test-1.zip",
+      "url": "https://github.com/Project-INE/Standard/releases/download/v2.0-public-test.1/Project-INE-Standard-v2.0-Public-Test-1.zip",
+      "size_bytes": 71146,
+      "sha256": "3849432da325b436f32fd83e9b20a476e2b8d0ad7c94bb08bf63a055bbdaebf8",
+      "checksum_url": "https://github.com/Project-INE/Standard/releases/download/v2.0-public-test.1/Project-INE-Standard-v2.0-Public-Test-1.zip.sha256"
+    },
+    "compatibility": {
+      "required_platform": "ChatGPT Projects",
+      "signed_in_required": true,
+      "project_only_memory_required": true,
+      "required_source_slots_for_one_pair": 6,
+      "recommended_source_slots_for_replacement": 8,
+      "verified_workflow": "Written play in a Windows web browser on personal ChatGPT Plus",
+      "unverified_workflows": [
+        "Complete Free-account workflow",
+        "Native apps",
+        "Managed workspaces",
+        "Other model providers"
+      ],
+      "variable_by_account_or_project": [
+        "Model and reasoning settings",
+        "File generation and upload limits",
+        "Native randomization and tool visibility",
+        "Usage allowances"
+      ],
+      "details_url": "https://project-ine.github.io/download.html#space"
+    },
+    "migration": {
+      "same_runtime_requires_migration": false,
+      "different_or_unknown_runtime": "review_component_sha256_before_resuming_or_changing_runtime",
+      "different_runtime_requires_explicit_authorization": true,
+      "preserve_complete_source_checkpoint_pair": true,
+      "verify_matching_destination_checkpoint_pair": true,
+      "guide_url": "https://github.com/Project-INE/Standard/blob/1dc0e934f2b8a653a398a40bc63e8b23aeff867c/Standard/INE-Standard-v2.0-Release-and-Operating-Guide.md#migrate-a-story"
+    }
+  },
+  "version_information_url": "https://project-ine.github.io/versions.html"
+}
