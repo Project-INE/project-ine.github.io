@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Saving and Recovery | Project INE</title><link rel="stylesheet" href="book.css"></head>
+<body><a href="#main" class="skip">Skip to content</a>
+<header><a class="brand" href="index.html" aria-label="Project INE home">Project INE</a><nav aria-label="Main"><a href="download.html">Download</a><a href="start.html">Getting Started</a><a href="guide.html">User Guide</a><a href="saving.html" aria-current="page">Saving and Recovery</a><a href="help.html">Troubleshooting</a><a href="feedback.html">Feedback</a><a href="about.html">About</a></nav></header>
+<main id="main" tabindex="-1"><article><h1>Saving and Recovery</h1><p>The dated screenshots show the ChatGPT web interface. <a href="licensing.html#interface-screenshots">Screenshot attribution and licensing</a>.</p><p>Each checkpoint contains two files for the same point in your story. Download and store both files before relying on the checkpoint.</p>
+ <section id="pair"><h2>1. Find checkpoint 001</h2><p>Once setup is final, expect the first pair when the opening pauses for your input. If you postponed the opening, expect both files before narration begins.</p><p><strong>Story State</strong> contains what you know and where you left off. <strong>Narrator State</strong> holds hidden facts. Keep the spoiler warning and avoid reading the contents.</p>
+<figure><a href="images/download.png" aria-label="Enlarge image. Two 001 attachments with the download arrow visible on Story State"><img width="564" height="177" src="images/download.png" alt="Two 001 attachments with the download arrow visible on Story State"></a><figcaption>10 · Hover over each attachment and download both · ChatGPT web, 14 December 2026</figcaption></figure>
+</section>
+ <section id="store"><h2>2. Store both records</h2><p>Download both files and keep a private local backup. Reopen the same story Project, select <strong>Sources → Add sources → Upload</strong>, and choose both downloaded files. Wait for both uploads to finish.</p>
+<figure><a href="images/stored.png" aria-label="Enlarge image. Narrator State 001 and Story State 001 appear above the guides in Sources"><img width="715" height="448" src="images/stored.png" alt="Narrator State 001 and Story State 001 appear above the guides in Sources"></a><figcaption>11 · Check the pair in Sources · ChatGPT web, 14 December 2026</figcaption></figure>
+<h3 id="verify">Verify both files without reading spoilers</h3>
+<p>Attachments in chat show that files were generated. Filenames listed in Sources show that the uploads are present. A matching check requires opening both stored files from Sources and reading their contents.</p>
+<p>If you want to avoid spoilers, keep Narrator State closed and ask a trusted helper with access to both stored files to do the check. OpenAI may limit tools in a Project, and a helper may be unable to open the files. Ask the helper to confirm access to both before reporting a result.</p>
+<blockquote>Open both checkpoint files directly in this Project’s Sources. Check that they are readable, complete and complementary. Compare their story title and ID, engine version, checkpoint number, last covered event, fictional time and location. Tell me whether both were opened and whether they match. Include only the checkpoint number and the result. If access or a check failed, state the reason without quoting file contents or continuing the story.</blockquote>
+<details><summary>Example reports without spoilers</summary>
+<p><strong>Verified:</strong> “Opened both stored files. Checkpoint 001 is complete. The shared fields match.”</p>
+<p><strong>Present, unverified:</strong> “Both filenames are listed. I could only open one file. Keep the previous verified pair.”</p>
+<p><strong>Mismatch:</strong> “Opened both stored files. Checkpoint numbers disagree. Use the previous verified pair.”</p>
+<p>These examples show the report format. If you cannot confirm that both files were opened and checked, keep this checkpoint unverified. Keep your backups and the last verified pair. The spoiler label is a warning. Anyone with access can open the file.</p>
+</details></section>
+ <section id="later"><h2>3. Replace a checkpoint</h2>
+<blockquote>Save here and give me both checkpoint files. Leave my decision pending.</blockquote>
+<p>Keep separate local backups for each checkpoint pair. Four guides plus the last verified pair use six slots. Keeping that pair while you upload and verify the new pair uses eight. For example, keep 001 in Sources while you check 002.</p>
+<ol>
+<li>Download and back up both new files. Upload both to Sources alongside the previous pair.</li>
+<li><a href="#verify">Verify both stored files</a>. If either file is missing, inaccessible or mismatched, keep the previous pair in Sources and resolve the problem first.</li>
+<li>Once the replacement is verified and the older pair is backed up locally, find the older Story State and Narrator State in Sources by checkpoint number. Open the action menu for each of those two old entries and choose the option to remove it from the Project. Check that the four guides and both files from the newest verified checkpoint remain.</li>
+</ol>
+<p>If you have fewer than two slots free, keep the new download backed up locally. Free space by removing only older pairs already backed up and superseded by a verified pair, or arrange enough capacity first. Keep the last verified pair in Sources while you check its replacement. Removing a source frees a Project slot. Copies in chats, Library or local storage may still exist.</p>
+</section>
+ <section id="resume"><h2>4. Resume a story</h2><p>Continue in the same chat, or open a new chat in this story Project.</p><blockquote>Continue my existing novel from the latest complete matching checkpoint. Confirm the number and where I was, without spoilers. Wait for my decision.</blockquote><p>Check for missing events after that save and supply only what was established. If records disagree or one is missing, use the newest earlier verified pair. Never mix numbers. With no good pair, preserve everything and reconstruct the last agreed moment in the original chat before requesting both files again. <a href="help.html#missing">What if files are missing?</a></p></section></article></main>
+<footer><div>Public Test 1 · Standard runtime 2.0</div><nav aria-label="Project information"><a href="questions.html">Questions About Project INE</a><a href="responsible-use.html">Responsible Use and Narrative Publication</a><a href="licensing.html">Licensing</a><a href="privacy.html">Feedback Privacy</a></nav></footer>
+</body></html>
